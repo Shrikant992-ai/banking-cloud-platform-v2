@@ -34,9 +34,3 @@ AWS, Terraform, Jenkins, Docker, Amazon EKS, SonarQube, Prometheus, Grafana, Bas
 
 ## Progress
 
-- [x] Day 1: Linux server setup, Git workflow, Bash automation, first service
-- [ ] Day 2: Terraform (AWS network and environments)
-- [ ] Day 3: IAM least privilege
-- [ ] Day 4: Jenkins CI/CD and SonarQube
-- [ ] Day 5: Docker
-- [ ] Day 6 and later: Amazon EKS, Kubernetes, monitoring, production readiness
